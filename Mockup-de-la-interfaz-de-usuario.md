@@ -1,0 +1,1 @@
+![](https://github.com/kant003/PracticaScrum2019/blob/master/Mockup.PNG)
